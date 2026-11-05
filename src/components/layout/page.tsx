@@ -12,7 +12,7 @@ export function Page({ children, className, withNav = true }: { children: React.
       initial={{ y: 8 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-      className={cn("mx-auto w-full max-w-xl px-5 pt-safe", withNav ? "pb-[calc(96px+env(safe-area-inset-bottom))]" : "pb-[calc(32px+env(safe-area-inset-bottom))]", className)}
+      className={cn("mx-auto w-full max-w-xl px-5 pt-safe md:max-w-2xl md:px-8 lg:max-w-5xl lg:px-10", withNav ? "pb-[calc(96px+env(safe-area-inset-bottom))]" : "pb-[calc(32px+env(safe-area-inset-bottom))]", className)}
     >
       {children}
     </motion.main>

@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 export function ActionBar({ children, className }: { children: React.ReactNode; className?: string }) {
   return (
     <div className={cn("fixed inset-x-0 bottom-[calc(62px+env(safe-area-inset-bottom))] z-30", className)}>
-      <div className="mx-auto max-w-xl bg-gradient-to-t from-ivory via-ivory/95 to-ivory/0 px-5 pt-6 pb-3">{children}</div>
+      <div className="mx-auto max-w-xl md:max-w-2xl lg:max-w-5xl bg-gradient-to-t from-ivory via-ivory/95 to-ivory/0 px-5 pt-6 pb-3">{children}</div>
     </div>
   );
 }

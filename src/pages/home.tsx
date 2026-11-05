@@ -166,7 +166,7 @@ export default function HomePage() {
           }
         />
         {favorites.length > 0 ? (
-          <ul className="space-y-3">
+          <ul className="space-y-3 lg:grid lg:grid-cols-2 lg:gap-4 lg:space-y-0">
             {favorites.map((w, i) => (
               <WineListCard key={w.id} index={i} wine={w.wine_snapshot} match={computeMatch(profile, w.wine_snapshot)} to={`/weine/${w.id}`} favorite />
             ))}

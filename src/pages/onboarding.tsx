@@ -77,7 +77,7 @@ function OnboardingFlow({ initial, hasProfile }: { initial: Partial<TasteAnswers
   };
 
   return (
-    <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col px-5 pt-safe pb-safe">
+    <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col px-5 pt-safe pb-safe md:max-w-2xl md:px-8 lg:max-w-4xl">
       <header className="flex items-center gap-3 pt-4 pb-2">
         <button onClick={back} className="grid size-11 shrink-0 place-items-center rounded-full text-charcoal transition hover:bg-cream active:scale-95" aria-label={step === 0 ? "Abbrechen" : "Vorherige Frage"}>
           {step === 0 ? <X className="size-5" /> : <ChevronLeft className="size-6" />}
@@ -108,7 +108,7 @@ function OnboardingFlow({ initial, hasProfile }: { initial: Partial<TasteAnswers
               control={form.control}
               name={question.key}
               render={({ field }) => (
-                <div role={question.kind === "multi" ? "group" : "radiogroup"} aria-labelledby={`q-${question.key}`} className="flex flex-col gap-2.5">
+                <div role={question.kind === "multi" ? "group" : "radiogroup"} aria-labelledby={`q-${question.key}`} className="flex flex-col gap-2.5 lg:grid lg:grid-cols-2 lg:gap-3">
                   {question.options.map((option, i) => {
                     const current = field.value as string | string[] | undefined;
                     const selected = question.kind === "multi" ? Array.isArray(current) && current.includes(option.id) : current === option.id;

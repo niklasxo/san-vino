@@ -26,8 +26,8 @@ export default function WelcomePage() {
   if (data?.onboardingCompleted) return <Navigate to="/" replace />;
 
   return (
-    <main className="grain mx-auto flex min-h-dvh w-full max-w-xl flex-col overflow-hidden px-6 pt-safe pb-safe">
-      <motion.div {...fade(0)} className="flex justify-center pt-6">
+    <main className="grain mx-auto flex min-h-dvh w-full max-w-xl flex-col overflow-hidden px-6 pt-safe pb-safe md:max-w-2xl lg:grid lg:max-w-6xl lg:grid-cols-2 lg:grid-rows-[auto_1fr_1fr] lg:gap-x-20 lg:px-12">
+      <motion.div {...fade(0)} className="flex justify-center pt-6 lg:col-span-2 lg:justify-start">
         <Logo />
       </motion.div>
 
@@ -35,21 +35,21 @@ export default function WelcomePage() {
         initial={{ opacity: 0, scale: 0.97 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 1.1, ease: [0.22, 1, 0.36, 1] }}
-        className="mx-auto mt-6 w-full max-w-[300px] sm:max-w-[330px]"
+        className="mx-auto mt-6 w-full max-w-[300px] sm:max-w-[330px] lg:row-span-2 lg:my-auto lg:max-w-[440px] lg:justify-self-center"
       >
         <HeroArt />
       </motion.div>
 
-      <div className="mt-8 text-center">
-        <motion.h1 {...fade(0.15)} className="text-balance font-serif text-[36px] leading-[1.08] text-charcoal sm:text-[42px]">
+      <div className="mt-8 text-center lg:mt-0 lg:self-end lg:text-left">
+        <motion.h1 {...fade(0.15)} className="text-balance font-serif text-[36px] leading-[1.08] text-charcoal sm:text-[42px] lg:text-[56px]">
           Wein finden, der wirklich zu dir passt.
         </motion.h1>
-        <motion.p {...fade(0.25)} className="mx-auto mt-4 max-w-sm text-pretty text-[16px] leading-relaxed text-taupe">
+        <motion.p {...fade(0.25)} className="mx-auto mt-4 max-w-sm text-pretty text-[16px] leading-relaxed text-taupe lg:mx-0 lg:max-w-md lg:text-[18px]">
           Kein Weinwissen nötig. Entdecke in wenigen Schritten deinen persönlichen Geschmack.
         </motion.p>
       </div>
 
-      <motion.div {...fade(0.35)} className="mt-auto pt-8 pb-6">
+      <motion.div {...fade(0.35)} className="mt-auto pt-8 pb-6 lg:mt-0 lg:max-w-md lg:self-start lg:pt-10">
         <Button block onClick={() => navigate("/onboarding")}>
           Meinen Geschmack entdecken <ArrowRight />
         </Button>

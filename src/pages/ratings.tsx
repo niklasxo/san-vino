@@ -32,7 +32,7 @@ export default function RatingsPage() {
           action={<Button size="md" onClick={() => navigate("/weine")}>Zu meinen Weinen</Button>}
         />
       ) : (
-        <ul className="space-y-3">
+        <ul className="space-y-3 lg:grid lg:grid-cols-2 lg:gap-4 lg:space-y-0">
           {rated.map((w, i) => {
             const r = w.rating!;
             const reasons = [...r.liked_reasons.map((x) => LIKED_REASONS[x]), ...r.disliked_reasons.map((x) => DISLIKED_REASONS[x])];

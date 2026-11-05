@@ -78,7 +78,7 @@ export default function MyWinesPage() {
             onChange={(v) => setParams(v === "alle" ? {} : { filter: v }, { replace: true })}
             options={FILTERS.map((f) => ({ value: f.value, label: f.label, count: list.filter(f.test).length }))}
           />
-          <ul className="mt-5 space-y-3">
+          <ul className="mt-5 space-y-3 lg:grid lg:grid-cols-2 lg:gap-4 lg:space-y-0">
             {visible.map((w, i) => (
               <WineListCard
                 key={w.id}

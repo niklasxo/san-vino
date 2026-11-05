@@ -122,7 +122,7 @@ export default function ScanResultPage() {
       <Page>
         {topBar}
         <PageHeading title="Wir haben mehrere Weine erkannt." subtitle="Welchen meinst du? Tipp ihn an, um dein Match zu sehen." />
-        <ul className="space-y-3">
+        <ul className="space-y-3 lg:grid lg:grid-cols-2 lg:gap-4 lg:space-y-0">
           {ranked.map(({ item, match }, i) => (
             <WineListCard key={item.id} index={i} wine={item.extracted_data} match={match} to={`/scan/${scan.id}/wein/${item.id}`} />
           ))}
@@ -197,7 +197,7 @@ export default function ScanResultPage() {
       {rest.length === 0 && !favorite ? (
         <p className="rounded-2xl bg-cream/70 p-4 text-[14px] text-taupe">Für diesen Filter gibt es keine sicheren Einschätzungen.</p>
       ) : (
-        <ul className="space-y-3">
+        <ul className="space-y-3 lg:grid lg:grid-cols-2 lg:gap-4 lg:space-y-0">
           {rest.map(({ item, match, variants }, i) => (
             <WineListCard key={item.id} index={i} rank={(favorite ? 2 : 1) + i} wine={item.extracted_data} match={match} to={`/scan/${scan.id}/wein/${item.id}`} extra={variantsNote(variants)} />
           ))}
@@ -208,7 +208,7 @@ export default function ScanResultPage() {
         <section className="mt-8">
           <h2 className="font-serif text-[20px] text-charcoal">Zu wenig Infos</h2>
           <p className="mt-1 mb-3 text-[14px] text-taupe">Diese Einträge konnten wir nicht sicher einschätzen – zum Beispiel, weil nur ein Name auf der Karte steht.</p>
-          <ul className="space-y-3">
+          <ul className="space-y-3 lg:grid lg:grid-cols-2 lg:gap-4 lg:space-y-0">
             {unsure.map(({ item, match, variants }, i) => (
               <WineListCard key={item.id} index={i} wine={item.extracted_data} match={match} to={`/scan/${scan.id}/wein/${item.id}`} extra={variantsNote(variants)} />
             ))}

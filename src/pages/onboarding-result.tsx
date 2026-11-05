@@ -19,7 +19,7 @@ export default function OnboardingResultPage() {
   const type = determineTasteType(profile);
 
   return (
-    <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col px-5 pt-safe pb-safe">
+    <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col px-5 pt-safe pb-safe md:max-w-2xl md:px-8 lg:max-w-4xl">
       <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }} className="pt-12 pb-7 text-center">
         <p className="text-[12px] font-semibold tracking-[0.2em] text-gold uppercase">Geschafft</p>
         <h1 className="mt-3 text-balance font-serif text-[32px] leading-[1.1] text-charcoal">Wir haben deinen Geschmack kennengelernt.</h1>
