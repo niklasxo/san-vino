@@ -43,9 +43,9 @@ export function Address() {
     <p>
       Niklas Schneider
       <br />
-      Felseckerstraße 8
+      Stukenweg 19
       <br />
-      90489 Nürnberg
+      59581 Warstein-Allagen
       <br />
       Deutschland
     </p>
